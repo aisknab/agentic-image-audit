@@ -1,0 +1,4 @@
+sku,title,price,currency,availability,image_url,product_url,gtin,brand,parent_sku
+SKU-ABC-BLK-M,Acme Runner – Black – M,129.00,AUD,InStock,https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg,https://example.com/p/SKU-ABC-BLK-M,0123456789012,Acme,SKU-ABC
+SKU-DEF-BLU-42,Acme Sneaker – Blue – 42,149.00,AUD,InStock,https://upload.wikimedia.org/wikipedia/commons/2/24/Blue_Tshirt.jpg,https://example.com/p/SKU-DEF-BLU-42,0098765432109,Acme,SKU-DEF
+SKU-GHI-GRN-L,Acme Backpack – Green – L,89.00,AUD,OutOfStock,https://upload.wikimedia.org/wikipedia/commons/9/9a/Backpack_green.jpg,https://example.com/p/SKU-GHI-GRN-L,0987654321123,Acme,SKU-GHI
